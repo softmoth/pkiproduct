@@ -1,0 +1,3 @@
+*.o
+/pkiproduct
+/phrase_options.txt
